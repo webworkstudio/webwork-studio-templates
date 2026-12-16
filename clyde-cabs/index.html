@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Taxi Glasgow | Fixed Prices, Airport Transfers | Clyde Cabs</title>
+<meta name="description" content="Private hire taxis and eight seat minibus hire in Glasgow. Fixed fares, airport transfers from £28 with waiting and flight tracking included, 24 hours.">
+<style>
+:root{
+  --ink:#1b1f22; --ink2:#5a636b; --line:#e2e6ea; --bg:#ffffff; --soft:#f5f7f9;
+  --brand:#232a38; --brand2:#141922; --accent:#d09a2a;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.16;letter-spacing:-.01em;margin:0 0 14px}
+h1{font-size:clamp(30px,4.8vw,52px)}
+h2{font-size:clamp(23px,3vw,32px)}
+h3{font-size:19px}
+p{margin:0 0 14px}
+a{color:var(--brand)}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 14px}
+.lede{font-size:19px;color:var(--ink2);max-width:62ch}
+header.site{border-bottom:1px solid var(--line);background:rgba(255,255,255,.96);position:sticky;top:0;z-index:30}
+.nav{display:flex;align-items:center;gap:20px;padding:16px 0}
+.brand{font-family:Georgia,"Times New Roman",serif;font-size:20px;text-decoration:none;color:var(--ink);line-height:1.2}
+.brand span{display:block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);margin-top:4px}
+.nav ul{display:flex;gap:18px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav a{color:var(--ink2);text-decoration:none;font-size:14px}
+.nav a:hover{color:var(--brand)}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:13px 22px;font-size:14px;letter-spacing:.05em;font-weight:600;border:1px solid var(--brand);border-radius:6px}
+.btn:hover{background:var(--brand2)}
+.btn.line{background:transparent;color:var(--brand)}
+.hero{padding:64px 0 52px;background:linear-gradient(180deg,var(--soft),var(--bg))}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:44px;align-items:center}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 16px}
+.note{font-size:13.5px;color:var(--ink2)}
+.panel{border:1px solid var(--line);background:#fff;padding:26px;border-radius:8px}
+.panel h3{border-bottom:1px solid var(--line);padding-bottom:10px}
+.panel ul{list-style:none;margin:0;padding:0}
+.panel li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;font-size:15px;color:var(--ink2);border-bottom:1px dotted var(--line)}
+.panel li:last-child{border-bottom:0}
+.panel li b{color:var(--ink)}
+section{padding:56px 0}
+section.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:36px}
+.card{border-top:2px solid var(--brand);padding-top:16px}
+.card p{color:var(--ink2);font-size:15px}
+.price{font-family:Georgia,"Times New Roman",serif;font-size:23px;color:var(--accent);margin:6px 0 0}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:13px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:18px;align-items:baseline}
+.list li em{display:block;font-style:normal;color:var(--ink2);font-size:13.5px}
+.list li span:last-child{font-family:Georgia,"Times New Roman",serif;font-size:18px;color:var(--brand);white-space:nowrap}
+.steps{counter-reset:s;margin:0;padding:0}
+.steps li{list-style:none;padding:16px 0 16px 46px;border-bottom:1px solid var(--line);position:relative;color:var(--ink2)}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:16px;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps b{color:var(--ink);display:block}
+.quote{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.5;margin:0 0 16px}
+.who{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{background:#fff;border:1px solid var(--line);padding:22px;border-radius:8px}
+.tile b{display:block;font-family:Georgia,"Times New Roman",serif;font-size:18px;margin-bottom:6px}
+.tile span{font-size:14px;color:var(--ink2)}
+.faq details{border-bottom:1px solid var(--line);padding:17px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:16.5px}
+.faq p{margin:11px 0 0;color:var(--ink2)}
+form{display:grid;gap:15px}
+label{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);display:block;margin-bottom:6px}
+input,textarea,select{width:100%;padding:12px 14px;border:1px solid var(--line);background:#fff;font:inherit;color:var(--ink);border-radius:6px}
+textarea{min-height:120px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.banner{background:var(--ink);color:#eef2f4;padding:40px 0}
+.banner .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.banner h2{color:#fff;margin:0}
+.crumb{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);padding:20px 0 0}
+.crumb a{color:var(--ink2);text-decoration:none}
+footer.site{border-top:1px solid var(--line);padding:44px 0 26px;margin-top:8px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
+footer h4{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px;color:var(--ink2)}
+footer a{color:var(--ink);text-decoration:none;display:block;padding:3px 0;font-size:14.5px}
+.small{font-size:13px;color:var(--ink2)}
+@media(max-width:820px){
+  .hero-grid,.grid2,.grid3,.two,.tiles,footer .cols{grid-template-columns:1fr}
+  .nav ul{display:none}
+}
+</style>
+</head>
+<body><div style="background:#0f1115;color:#e8edf2;font:13px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;padding:9px 16px;text-align:center">Sample demo by <a href="/samples/" style="color:#6ee7b7;text-decoration:none">Webwork Studio</a> &middot; Clyde Cabs &middot; <a href="/services/" style="color:#6ee7b7;text-decoration:none">Order your site</a></div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Clyde Cabs<span>Taxis and minibus hire in Glasgow</span></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="pricing.html">Prices</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="work.html">Our work</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="faq.html">FAQs</a></li>
+      <li><a href="areas.html">Areas</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Glasgow &middot; Taxi and minibus hire</p>
+        <h1>Airport runs and city journeys at a price agreed before you get in.</h1>
+        <p class="lede">A fixed price quoted on the phone, a driver who texts when he is outside, and card payment in the car. Saloons, estates and an eight seat minibus, licensed and insured for private hire across Greater Glasgow.</p>
+        <div class="actions">
+          <a class="btn" href="contact.html">Book a journey</a>
+          <a class="btn line" href="pricing.html">See our prices</a>
+        </div>
+        <p class="note">Glasgow and the surrounding towns, 24 hours. Airport pickups include the first hour of waiting and flight tracking, so a delayed landing costs nothing extra.</p>
+      </div>
+      <div class="panel">
+        <h3>Example fares</h3>
+        <ul>
+        <li><span>Airport transfers</span><span>£28</span></li>
+        <li><span>City journeys</span><span>from £7</span></li>
+        <li><span>Minibus, eight seats</span><span>from £45</span></li>
+        <li><span>Corporate accounts</span><span>monthly invoice</span></li>
+        <li><span>Weddings and events</span><span>from £85</span></li>
+        <li><span>Hospital and clinic runs</span><span>from £12</span></li>
+        </ul>
+        <p class="small" style="margin-top:14px">Every fare is quoted before booking and does not change in traffic. The figures below are the usual prices from Glasgow city centre.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2>What we drive</h2>
+      <div class="grid3" style="margin-top:26px">
+      <div class="card">
+        <h3>Airport transfers</h3>
+        <p>Glasgow Airport from the city centre, waiting and flight tracking included.</p>
+        <p class="price">£28</p>
+      </div>
+      <div class="card">
+        <h3>City journeys</h3>
+        <p>Short hops across the city, fixed price rather than a meter.</p>
+        <p class="price">from £7</p>
+      </div>
+      <div class="card">
+        <h3>Minibus, eight seats</h3>
+        <p>Airport runs and nights out where one car is not enough.</p>
+        <p class="price">from £45</p>
+      </div>
+      </div>
+      <p style="margin-top:26px"><a class="btn line" href="services.html">All services and what they include</a></p>
+    </div>
+  </section>
+
+  <section class="soft">
+    <div class="wrap grid2">
+      <div>
+        <p class="eyebrow">Why people stay with us</p>
+        <h2>A fixed price, not a meter</h2>
+        <p>Nobody enjoys watching a meter in traffic. Every journey here is quoted at the time of booking, and that figure is what you pay, whether the Kingston Bridge is moving or not. Airport pickups include an hour of waiting and the flight is tracked, so a delayed landing does not turn into an argument about the fare. Card payment works in every car, and a receipt goes to your email if you want one for expenses.</p>
+      </div>
+      <ol class="steps">
+        <li><b>Book by phone or message</b>Give the pickup, the destination and the time. You get a fixed price before anything is confirmed.</li>
+        <li><b>The driver texts on arrival</b>A message with the car and the registration when he is outside, not a knock you might not hear.</li>
+        <li><b>Pay in the car</b>Card, cash or account. An email receipt for expenses if you ask for one.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">In their words</p>
+      <blockquote class="quote">"Booked an early flight and expected the usual mess. The price on the phone was the price at the other end, the driver was outside ten minutes early, and the flight was delayed by an hour on the way back with no extra charge. It has been the same three drivers every week since."</blockquote>
+      <p class="who">Fiona, Shawlands</p>
+    </div>
+  </section>
+</main>
+
+<div class="banner">
+  <div class="wrap">
+    <h2>Airport runs booked 24 hours. Call 0141 445 7788.</h2>
+    <a class="btn" style="background:var(--accent);border-color:var(--accent)" href="contact.html">Get in touch</a>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <a class="brand" href="index.html">Clyde Cabs<span>Taxis and minibus hire in Glasgow</span></a>
+      <p class="small" style="margin-top:14px">112 Paisley Road West, Glasgow G51 1LR<br>0141 445 7788 &middot; bookings@clydecabs.co.uk</p>
+      <p class="small">24 hours, every day</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Prices</a>
+      <a href="about.html">About us</a>
+      <a href="work.html">Our work</a>
+      <a href="faq.html">FAQs</a>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <a href="contact.html">Book or ask a question</a>
+      <a href="areas.html">Areas we cover</a>
+      <a href="reviews.html">Reviews</a>
+      <p class="small" style="margin-top:12px">&copy; 2026 Clyde Cabs. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<div id="ourproducts" style="text-align:center;padding:16px 12px;font:600 13px/1.4 system-ui,Tahoma,sans-serif"></div>
+<footer style="border-top:1px solid #e2e6ea;background:#f5f7f9;padding:22px 16px;text-align:center;font:13.5px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#5a636b">Built by <a href="https://webwork-studio.pages.dev/" style="color:#3a4a63;text-decoration:none;font-weight:600">Webwork Studio</a> &mdash; need changes or a site like this? <a href="https://webwork-studio.pages.dev/services/" style="color:#3a4a63;text-decoration:underline">webwork-studio.pages.dev/services</a></footer></body>
+</html>

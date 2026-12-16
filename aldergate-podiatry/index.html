@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Podiatry Clinic Website Demo | Aldergate Podiatry</title>
+<meta name="description" content="A demo website for a podiatry clinic, with routine foot care, nail and heel pain appointments and example prices.">
+<style>
+:root{
+  --ink:#1b1f22; --ink2:#5a636b; --line:#e2e6ea; --bg:#ffffff; --soft:#f5f7f9;
+  --brand:#2c5a63; --brand2:#1b3b41; --accent:#a5703c;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Georgia, 'Times New Roman', serif;font-weight:400;line-height:1.16;letter-spacing:-.01em;margin:0 0 14px}
+h1{font-size:clamp(30px,4.8vw,52px)}
+h2{font-size:clamp(23px,3vw,32px)}
+h3{font-size:19px}
+p{margin:0 0 14px}
+a{color:var(--brand)}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 14px}
+.lede{font-size:19px;color:var(--ink2);max-width:62ch}
+header.site{border-bottom:1px solid var(--line);background:rgba(255,255,255,.96);position:sticky;top:0;z-index:30}
+.nav{display:flex;align-items:center;gap:20px;padding:16px 0}
+.brand{font-family:Georgia, 'Times New Roman', serif;font-size:20px;text-decoration:none;color:var(--ink);line-height:1.2}
+.brand span{display:block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);margin-top:4px}
+.nav ul{display:flex;gap:18px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav a{color:var(--ink2);text-decoration:none;font-size:14px}
+.nav a:hover{color:var(--brand)}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:13px 22px;font-size:14px;letter-spacing:.05em;font-weight:600;border:1px solid var(--brand);border-radius:10px}
+.btn:hover{background:var(--brand2)}
+.btn.line{background:transparent;color:var(--brand)}
+.hero{padding:64px 0 52px;background:linear-gradient(180deg,var(--soft),var(--bg))}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:44px;align-items:center}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 16px}
+.note{font-size:13.5px;color:var(--ink2)}
+.panel{border:1px solid var(--line);background:#fff;padding:26px;border-radius:8px}
+.panel h3{border-bottom:1px solid var(--line);padding-bottom:10px}
+.panel ul{list-style:none;margin:0;padding:0}
+.panel li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;font-size:15px;color:var(--ink2);border-bottom:1px dotted var(--line)}
+.panel li:last-child{border-bottom:0}
+.panel li b{color:var(--ink)}
+section{padding:56px 0}
+section.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:36px}
+.card{border-top:2px solid var(--brand);padding-top:16px}
+.card p{color:var(--ink2);font-size:15px}
+.price{font-family:Georgia, 'Times New Roman', serif;font-size:23px;color:var(--accent);margin:6px 0 0}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:13px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:18px;align-items:baseline}
+.list li em{display:block;font-style:normal;color:var(--ink2);font-size:13.5px}
+.list li span:last-child{font-family:Georgia, 'Times New Roman', serif;font-size:18px;color:var(--brand);white-space:nowrap}
+.steps{counter-reset:s;margin:0;padding:0}
+.steps li{list-style:none;padding:16px 0 16px 46px;border-bottom:1px solid var(--line);position:relative;color:var(--ink2)}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:16px;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps b{color:var(--ink);display:block}
+.quote{font-family:Georgia, 'Times New Roman', serif;font-size:21px;line-height:1.5;margin:0 0 16px}
+.who{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{background:#fff;border:1px solid var(--line);padding:22px;border-radius:8px}
+.tile b{display:block;font-family:Georgia, 'Times New Roman', serif;font-size:18px;margin-bottom:6px}
+.tile span{font-size:14px;color:var(--ink2)}
+.faq details{border-bottom:1px solid var(--line);padding:17px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:16.5px}
+.faq p{margin:11px 0 0;color:var(--ink2)}
+form{display:grid;gap:15px}
+label{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);display:block;margin-bottom:6px}
+input,textarea,select{width:100%;padding:12px 14px;border:1px solid var(--line);background:#fff;font:inherit;color:var(--ink);border-radius:10px}
+textarea{min-height:120px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.banner{background:var(--ink);color:#eef2f4;padding:40px 0}
+.banner .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.banner h2{color:#fff;margin:0}
+.crumb{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);padding:20px 0 0}
+.crumb a{color:var(--ink2);text-decoration:none}
+footer.site{border-top:1px solid var(--line);padding:44px 0 26px;margin-top:8px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
+footer h4{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px;color:var(--ink2)}
+footer a{color:var(--ink);text-decoration:none;display:block;padding:3px 0;font-size:14.5px}
+.small{font-size:13px;color:var(--ink2)}
+@media(max-width:820px){
+  .hero-grid,.grid2,.grid3,.two,.tiles,footer .cols{grid-template-columns:minmax(0,1fr)}
+  .panel,.panel select,.list li span{min-width:0;max-width:100%;overflow-wrap:anywhere}
+  .list li{flex-wrap:wrap}
+  .list li span:last-child{white-space:normal}
+  .nav ul{display:none}
+}
+</style>
+</head>
+<body><div style="background:#0f1115;color:#e8edf2;font:13px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;padding:9px 16px;text-align:center">Sample demo by <a href="/samples/" style="color:#6ee7b7;text-decoration:none">Webwork Studio</a> &middot; Aldergate Podiatry &middot; <a href="/services/" style="color:#6ee7b7;text-decoration:none">Order your site</a></div>
+<p style="text-align:center;margin:0;padding:5px 12px;background:var(--soft);font-size:13px">Website template demo. Business details, prices and reviews are examples.</p>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Aldergate Podiatry<span>Foot care clinic for everyday walking</span></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="pricing.html">Prices</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="work.html">Our work</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="faq.html">FAQs</a></li>
+      <li><a href="areas.html">Areas</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Shrewsbury &middot; Podiatry and foot health</p>
+        <h1>Foot care that keeps you on your feet.</h1>
+        <p class="lede">Aldergate Podiatry is a sample clinic website for a podiatrist working with everyday foot problems: hard skin, ingrown nails, heel pain and the feet of people who stand all day. Appointments happen in a treatment room with a proper chair, light and sterilised instruments.</p>
+        <div class="actions">
+          <a class="btn" href="contact.html">Book an appointment</a>
+          <a class="btn line" href="pricing.html">See our prices</a>
+        </div>
+        <p class="note">Sample appointments last 30 to 45 minutes. Bring a list of your medicines and tell the clinic about diabetes, poor circulation or blood thinners before treatment.</p>
+      </div>
+      <div class="panel">
+        <h3>Clinic appointments</h3>
+        <ul>
+        <li><span>Routine foot care</span><span>£45</span></li>
+        <li><span>Ingrown toenail</span><span>£65</span></li>
+        <li><span>Heel and arch pain</span><span>£60</span></li>
+        <li><span>Diabetic foot check</span><span>£55</span></li>
+        <li><span>Verruca treatment</span><span>£40</span></li>
+        <li><span>Home visit</span><span>£85</span></li>
+        </ul>
+        <p class="small" style="margin-top:14px">Example prices for a Shrewsbury clinic. Update fees, home-visit charges and cancellation terms before going live.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2>What the clinic treats</h2>
+      <div class="grid3" style="margin-top:26px">
+      <div class="card">
+        <h3>Routine foot care</h3>
+        <p>Nails cut, hard skin reduced and the whole foot checked in a 30-minute appointment.</p>
+        <p class="price">£45</p>
+      </div>
+      <div class="card">
+        <h3>Ingrown toenail</h3>
+        <p>Assessment and careful nail edge work, with a follow-up plan if the nail keeps returning.</p>
+        <p class="price">£65</p>
+      </div>
+      <div class="card">
+        <h3>Heel and arch pain</h3>
+        <p>A longer appointment to look at how you stand and walk, with exercises to take home.</p>
+        <p class="price">£60</p>
+      </div>
+      </div>
+      <p style="margin-top:26px"><a class="btn line" href="services.html">All services and what they include</a></p>
+    </div>
+  </section>
+
+  <section class="soft">
+    <div class="wrap grid2">
+      <div>
+        <p class="eyebrow">Why people stay with us</p>
+        <h2>A short wait, a proper look</h2>
+        <p>Most people book when walking has started to hurt. A podiatrist can usually say what is causing it in one appointment and give you something to do about it. This page sets out the appointments, the fees and the questions the clinic asks before treatment, so nobody arrives unsure of what happens next.</p>
+      </div>
+      <ol class="steps">
+        <li><b>Book and say what hurts</b>Mention the problem, how long it has lasted and any condition that affects your feet or healing. That decides whether you need a routine slot or a longer one.</li>
+        <li><b>Come in with the right details</b>Bring your medicine list, the shoes you wear most and any letters from your GP or diabetes team. Tell the clinic if you take blood thinners.</li>
+        <li><b>Leave with a plan</b>You should know what was treated, what to expect in the next few days and when to come back. Ask for the advice in writing if it helps.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">In their words</p>
+      <blockquote class="quote">"Example: I had put up with the nail for months. It was sorted in one visit and I knew what to do if it came back."</blockquote>
+      <p class="who">Sample patient review</p>
+    </div>
+  </section>
+</main>
+
+<div class="banner">
+  <div class="wrap">
+    <h2>Feet hurting when you walk? Start with a 30-minute appointment.</h2>
+    <a class="btn" style="background:var(--accent);border-color:var(--accent)" href="contact.html">Get in touch</a>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <a class="brand" href="index.html">Aldergate Podiatry<span>Foot care clinic for everyday walking</span></a>
+      <p class="small" style="margin-top:14px">Sample address: 14 Aldergate Mews, Shrewsbury<br>Add your clinic number &middot; hello@example.com</p>
+      <p class="small">Sample hours: Monday to Friday 9am to 5pm, Saturday mornings by arrangement</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Prices</a>
+      <a href="about.html">About us</a>
+      <a href="work.html">Our work</a>
+      <a href="faq.html">FAQs</a>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <a href="contact.html">Book or ask a question</a>
+      <a href="areas.html">Areas we cover</a>
+      <a href="reviews.html">Reviews</a>
+      <p class="small" style="margin-top:12px">&copy; 2026 Aldergate Podiatry. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<div id="ourproducts" style="text-align:center;padding:16px 12px;font:600 13px/1.4 system-ui,Tahoma,sans-serif"></div>
+<footer style="border-top:1px solid #e2e6ea;background:#f5f7f9;padding:22px 16px;text-align:center;font:13.5px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#5a636b">Built by <a href="https://webwork-studio.pages.dev/" style="color:#3a4a63;text-decoration:none;font-weight:600">Webwork Studio</a> &mdash; need changes or a site like this? <a href="https://webwork-studio.pages.dev/services/" style="color:#3a4a63;text-decoration:underline">webwork-studio.pages.dev/services</a></footer></body>
+</html>

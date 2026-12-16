@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Passenger Reviews | Taxi Glasgow | Clyde Cabs</title>
+<meta name="description" content="Passenger reviews of Clyde Cabs in Glasgow: airport transfers, minibus hire, wedding cars and corporate accounts.">
+<style>
+:root{
+  --ink:#1b1f22; --ink2:#5a636b; --line:#e2e6ea; --bg:#ffffff; --soft:#f5f7f9;
+  --brand:#232a38; --brand2:#141922; --accent:#d09a2a;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.16;letter-spacing:-.01em;margin:0 0 14px}
+h1{font-size:clamp(30px,4.8vw,52px)}
+h2{font-size:clamp(23px,3vw,32px)}
+h3{font-size:19px}
+p{margin:0 0 14px}
+a{color:var(--brand)}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 14px}
+.lede{font-size:19px;color:var(--ink2);max-width:62ch}
+header.site{border-bottom:1px solid var(--line);background:rgba(255,255,255,.96);position:sticky;top:0;z-index:30}
+.nav{display:flex;align-items:center;gap:20px;padding:16px 0}
+.brand{font-family:Georgia,"Times New Roman",serif;font-size:20px;text-decoration:none;color:var(--ink);line-height:1.2}
+.brand span{display:block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink2);margin-top:4px}
+.nav ul{display:flex;gap:18px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav a{color:var(--ink2);text-decoration:none;font-size:14px}
+.nav a:hover{color:var(--brand)}
+.btn{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:13px 22px;font-size:14px;letter-spacing:.05em;font-weight:600;border:1px solid var(--brand);border-radius:6px}
+.btn:hover{background:var(--brand2)}
+.btn.line{background:transparent;color:var(--brand)}
+.hero{padding:64px 0 52px;background:linear-gradient(180deg,var(--soft),var(--bg))}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:44px;align-items:center}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 16px}
+.note{font-size:13.5px;color:var(--ink2)}
+.panel{border:1px solid var(--line);background:#fff;padding:26px;border-radius:8px}
+.panel h3{border-bottom:1px solid var(--line);padding-bottom:10px}
+.panel ul{list-style:none;margin:0;padding:0}
+.panel li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;font-size:15px;color:var(--ink2);border-bottom:1px dotted var(--line)}
+.panel li:last-child{border-bottom:0}
+.panel li b{color:var(--ink)}
+section{padding:56px 0}
+section.soft{background:var(--soft)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:36px}
+.card{border-top:2px solid var(--brand);padding-top:16px}
+.card p{color:var(--ink2);font-size:15px}
+.price{font-family:Georgia,"Times New Roman",serif;font-size:23px;color:var(--accent);margin:6px 0 0}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:13px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:18px;align-items:baseline}
+.list li em{display:block;font-style:normal;color:var(--ink2);font-size:13.5px}
+.list li span:last-child{font-family:Georgia,"Times New Roman",serif;font-size:18px;color:var(--brand);white-space:nowrap}
+.steps{counter-reset:s;margin:0;padding:0}
+.steps li{list-style:none;padding:16px 0 16px 46px;border-bottom:1px solid var(--line);position:relative;color:var(--ink2)}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:16px;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps b{color:var(--ink);display:block}
+.quote{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.5;margin:0 0 16px}
+.who{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tile{background:#fff;border:1px solid var(--line);padding:22px;border-radius:8px}
+.tile b{display:block;font-family:Georgia,"Times New Roman",serif;font-size:18px;margin-bottom:6px}
+.tile span{font-size:14px;color:var(--ink2)}
+.faq details{border-bottom:1px solid var(--line);padding:17px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:16.5px}
+.faq p{margin:11px 0 0;color:var(--ink2)}
+form{display:grid;gap:15px}
+label{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);display:block;margin-bottom:6px}
+input,textarea,select{width:100%;padding:12px 14px;border:1px solid var(--line);background:#fff;font:inherit;color:var(--ink);border-radius:6px}
+textarea{min-height:120px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.banner{background:var(--ink);color:#eef2f4;padding:40px 0}
+.banner .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.banner h2{color:#fff;margin:0}
+.crumb{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);padding:20px 0 0}
+.crumb a{color:var(--ink2);text-decoration:none}
+footer.site{border-top:1px solid var(--line);padding:44px 0 26px;margin-top:8px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
+footer h4{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px;color:var(--ink2)}
+footer a{color:var(--ink);text-decoration:none;display:block;padding:3px 0;font-size:14.5px}
+.small{font-size:13px;color:var(--ink2)}
+@media(max-width:820px){
+  .hero-grid,.grid2,.grid3,.two,.tiles,footer .cols{grid-template-columns:1fr}
+  .nav ul{display:none}
+}
+</style>
+</head>
+<body><div style="background:#0f1115;color:#e8edf2;font:13px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;padding:9px 16px;text-align:center">Sample demo by <a href="/samples/" style="color:#6ee7b7;text-decoration:none">Webwork Studio</a> &middot; Clyde Cabs &middot; <a href="/services/" style="color:#6ee7b7;text-decoration:none">Order your site</a></div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">Clyde Cabs<span>Taxis and minibus hire in Glasgow</span></a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="pricing.html">Prices</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="work.html">Our work</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="faq.html">FAQs</a></li>
+      <li><a href="areas.html">Areas</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+<div class="wrap crumb"><a href="index.html">Home</a> &nbsp;/&nbsp; Reviews</div>
+
+<main>
+  <section>
+    <div class="wrap">
+      <p class="eyebrow">Reviews</p>
+      <h1>What passengers say</h1>
+      <p class="lede">Reviews from the last few months, kept as written.</p>
+      <div class="grid2" style="margin-top:28px">
+      <div class="card"><blockquote class="quote">"Booked an early flight and expected the usual mess. The price on the phone was the price at the other end, the driver was outside ten minutes early, and the flight was delayed by an hour on the way back with no extra charge. It has been the same three drivers every week since."</blockquote><p class="who">Fiona, Shawlands</p></div>
+      <div class="card"><blockquote class="quote">"We use Clyde Cabs for all our client visits. One invoice a month, receipts with the cost code on them, and a dispatcher who knows the account by name. Our finance team stopped asking questions in the second month."</blockquote><p class="who">Iain, Finnieston</p></div>
+      <div class="card"><blockquote class="quote">"Eight of us for a hen night and the minibus turned up on time with a driver who had the patience of a saint. Quoted £45, paid £45, and he waited at the end without being asked."</blockquote><p class="who">Lauren, Dennistoun</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="banner">
+  <div class="wrap">
+    <h2>Airport runs booked 24 hours. Call 0141 445 7788.</h2>
+    <a class="btn" style="background:var(--accent);border-color:var(--accent)" href="contact.html">Get in touch</a>
+  </div>
+</div>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <a class="brand" href="index.html">Clyde Cabs<span>Taxis and minibus hire in Glasgow</span></a>
+      <p class="small" style="margin-top:14px">112 Paisley Road West, Glasgow G51 1LR<br>0141 445 7788 &middot; bookings@clydecabs.co.uk</p>
+      <p class="small">24 hours, every day</p>
+    </div>
+    <div>
+      <h4>Pages</h4>
+      <a href="services.html">Services</a>
+      <a href="pricing.html">Prices</a>
+      <a href="about.html">About us</a>
+      <a href="work.html">Our work</a>
+      <a href="faq.html">FAQs</a>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <a href="contact.html">Book or ask a question</a>
+      <a href="areas.html">Areas we cover</a>
+      <a href="reviews.html">Reviews</a>
+      <p class="small" style="margin-top:12px">&copy; 2026 Clyde Cabs. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<div id="ourproducts" style="text-align:center;padding:16px 12px;font:600 13px/1.4 system-ui,Tahoma,sans-serif"></div>
+<footer style="border-top:1px solid #e2e6ea;background:#f5f7f9;padding:22px 16px;text-align:center;font:13.5px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:#5a636b">Built by <a href="https://webwork-studio.pages.dev/" style="color:#3a4a63;text-decoration:none;font-weight:600">Webwork Studio</a> &mdash; need changes or a site like this? <a href="https://webwork-studio.pages.dev/services/" style="color:#3a4a63;text-decoration:underline">webwork-studio.pages.dev/services</a></footer></body>
+</html>
